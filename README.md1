@@ -1,0 +1,37 @@
+
+# Network Engineering Labs
+
+## My Learning Projects
+
+I am learning practical Network Engineering.
+
+### Topics
+
+1. OSI Model
+2. TCP/IP Model
+3. IPv4 and IPv6
+4. Subnetting
+5. VLAN Configuration
+6. Trunking
+7. STP
+8. OSPF
+9. DHCP
+10. DNS
+
+## Lab 01: Basic Network
+
+Devices:
+- 1 Router
+- 1 Switch
+- 2 PCs
+
+Objective:
+Understand how devices communicate
+inside a local network.
+
+Tools:
+- Cisco Packet Tracer
+- Wireshark
+- GNS3
+
+Status: Learning
